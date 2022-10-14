@@ -1,4 +1,4 @@
-Life Cycle
+-Life Cycle
 Procedures
  Branchs
  Version Control tagging 
@@ -30,3 +30,12 @@ Going to Production
   procedure checklists
   Bulk functionality
 Non functional requirements
+Hacky code
+Every line needs maintenance
+Teams and Personality Matching
+  Attention to detail person: test, pre, pro
+  Creative and Fast minds: closer to prototyping
+
+CONSULTAR AMIGOS / COLEGAS
+Problemas de Ingenieria
+
