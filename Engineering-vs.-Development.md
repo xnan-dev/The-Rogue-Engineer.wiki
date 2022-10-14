@@ -35,7 +35,21 @@ Every line needs maintenance
 Teams and Personality Matching
   Attention to detail person: test, pre, pro
   Creative and Fast minds: closer to prototyping
-
+Standard practices
+Performance problems
+  Balancing with complexity
+Making developers life miserable vs. good engineering
+  What piss off engineers vs. what piss off developers
+    crappy code, spagetti
+    bad OO design
+    bad Arquitecture
+    bad Procedures
+    Faulty or inconsistent behavior
+Change Fast vs. Slow
+    Don't couple functionality that change fast with
+    funcitonality that change slow (the fast will break the slow)
+    Code and Databases (structures, content size)
+    
 CONSULTAR AMIGOS / COLEGAS
 Problemas de Ingenieria
 
