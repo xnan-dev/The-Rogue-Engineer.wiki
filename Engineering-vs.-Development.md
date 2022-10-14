@@ -49,6 +49,8 @@ Change Fast vs. Slow
     Don't couple functionality that change fast with
     funcitonality that change slow (the fast will break the slow)
     Code and Databases (structures, content size)
+Event Tracking and Tracing
+    Whats going on, what fails, what works
     
 CONSULTAR AMIGOS / COLEGAS
 Problemas de Ingenieria
