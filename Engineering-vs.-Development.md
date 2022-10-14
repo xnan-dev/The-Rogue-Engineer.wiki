@@ -51,7 +51,7 @@ Change Fast vs. Slow
     Code and Databases (structures, content size)
 Event Tracking and Tracing
     Whats going on, what fails, what works
-    
+Architecture Types on Prototype vs. Production    
 CONSULTAR AMIGOS / COLEGAS
 Problemas de Ingenieria
 
