@@ -1,3 +1,4 @@
+Taming Software Engineering for Developers
 -Life Cycle
 Procedures
  Branchs
@@ -57,6 +58,8 @@ Problemas de Ingenieria
 Testing goes deeper
 branching gets deeper
 non functional requirements goes deeper
+deployment infraestructure gets allocated
+deployment environments get designed and prepared
 
 
 
