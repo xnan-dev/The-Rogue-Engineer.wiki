@@ -115,3 +115,4 @@ Treat like a frog your prototype and like a prince your productive system
 The size does not matter (at least in software), you can have a hundred line production software and a hundred
 thousand prototype
 not perfect, acceptable. Tapizados bolivianos, un punto salido, para recordar que solo dios es perfecto.
+security, internet the ocean or the pond
