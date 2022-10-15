@@ -101,4 +101,10 @@ force people to comment non trivial code
 force people to comment DO NOT TOUCH code
 if method semanthics is not clear, it's better to refactor to split mixed behaviors
 do not add any non MVP functionality at the expense of postponing go live
+testimonials from developers about productions epic fails
+missing keys, foreing keys etc, is ok in a prototype, in production it is not
+keep track of storage structure changes, diffs
+modules and components that you need in production but depend on production
+quotes from outside computing (literature, philosophy, etc)
+
 
