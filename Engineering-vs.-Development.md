@@ -120,3 +120,5 @@ you have a prototype, grafico de torta, what you think you have, what you have
 decoupling components and instance failure: one user failure should not affect others, one complex component failure should not make base components fail.
 compartimientos estancos en barcos
 single points of systemic failures
+component criticality
+
