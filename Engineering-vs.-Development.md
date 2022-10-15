@@ -92,4 +92,12 @@ avoid unsafe refactoring, after deciding to go live
 someone else should try it
 border cases
 give it to try it to mean people
+do not be so naive to rewrite from scratch something you have in production
+you will loss tons of details and chatch ya code
+do not allow the code to go bad
+do not mix functionality, even if it is not normal flow handling, isolate code
+in meaningful functions to avoid lossing semanthic info
+force people to comment non trivial code
+force people to comment DO NOT TOUCH code
+
 
