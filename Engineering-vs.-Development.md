@@ -68,3 +68,11 @@ design extension, deprecating old design
 IoC and components mobility
 lessions from working with productive systems
 hot fix at design time vs. production time
+NOT just a protype Mantras
+if it is not stable running is just a prototype (Bart writing on the board)
+if it is not live is just a prototype
+if no one is using for real use is just a prototype
+if no one depends on it, is just a prototype
+if no one gets pissed of when it hard fals, it is just a prototype
+if it goes off line for long time when it hard fails, it is just a prototype
+if no one outside the team is using it, is just a prototype
