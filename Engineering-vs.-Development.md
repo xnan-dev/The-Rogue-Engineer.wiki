@@ -89,5 +89,7 @@ keep TOC develeopers, to details, and adult people, family guys, at production s
 dilbert strips, sympson memes, batman memes
 freeze functionality once you decide to go live, top priority is stability and polishing
 avoid unsafe refactoring, after deciding to go live
-
+someone else should try it
+border cases
+give it to try it to mean people
 
