@@ -60,6 +60,7 @@ branching gets deeper
 non functional requirements goes deeper
 deployment infraestructure gets allocated
 deployment environments get designed and prepared
+ocassional hard fails gets forbidden
 
 
 
