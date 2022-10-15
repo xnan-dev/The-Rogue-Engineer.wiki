@@ -1,4 +1,6 @@
 Taming Software Engineering for Developers
+From prototypes to Production
+
 -Life Cycle
 Procedures
  Branchs
@@ -61,6 +63,8 @@ non functional requirements goes deeper
 deployment infraestructure gets allocated
 deployment environments get designed and prepared
 ocassional hard fails gets forbidden
-
+closed for modification to avoid 
+design extension, deprecating old design
+IoC and components mobility
 
 
