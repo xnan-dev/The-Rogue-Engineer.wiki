@@ -66,5 +66,5 @@ ocassional hard fails gets forbidden
 closed for modification to avoid 
 design extension, deprecating old design
 IoC and components mobility
-
-
+lessions from working with productive systems
+hot fix at design time vs. production time
