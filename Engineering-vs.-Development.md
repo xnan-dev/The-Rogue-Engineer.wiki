@@ -122,4 +122,4 @@ compartimientos estancos en barcos
 single points of systemic failures
 component criticality
 building vs. creating for non core tools and systems
-
+over designing architecture when prototyping, vs. short sight designing when developing product
