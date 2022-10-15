@@ -116,3 +116,4 @@ The size does not matter (at least in software), you can have a hundred line pro
 thousand prototype
 not perfect, acceptable. Tapizados bolivianos, un punto salido, para recordar que solo dios es perfecto.
 security, internet the ocean or the pond
+you have a prototype, grafico de torta, what you think you have, what you have
