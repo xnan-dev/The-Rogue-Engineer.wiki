@@ -121,4 +121,5 @@ decoupling components and instance failure: one user failure should not affect o
 compartimientos estancos en barcos
 single points of systemic failures
 component criticality
+building vs. creating for non core tools and systems
 
