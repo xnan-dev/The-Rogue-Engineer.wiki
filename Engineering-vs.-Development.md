@@ -83,7 +83,8 @@ do not send to production branch anything sketchy
 batch changes to production to allow manual, thorough testing
 programmers shall not play with production, hay tabla (simpson)
 programmers shall not play with preproduction, hay tabla (simpson)
-keep fast, creative, cheerful developers at protopying , test ideas.
-keep TOC develeopers at production support, testing and maintenance.
-
+matching personality
+keep fast, creative, cheerful developers, kids at protopying , test ideas.
+keep TOC develeopers, to details, and adult people, family guys, at production support, testing and maintenance.
+dilbert strips, sympson memes, batman memes
 
