@@ -81,4 +81,6 @@ If the software includes sketchy or half baked functionality, it should
 be marked as experimental, should not go to production
 do not send to production branch anything sketchy
 batch changes to production to allow manual, thorough testing
+programmers shall not play with production, hay tabla (simpson)
+programmers shall not play with preproduction, hay tabla (simpson)
 
