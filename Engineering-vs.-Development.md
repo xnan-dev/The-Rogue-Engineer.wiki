@@ -99,5 +99,5 @@ do not mix functionality, even if it is not normal flow handling, isolate code
 in meaningful functions to avoid lossing semanthic info
 force people to comment non trivial code
 force people to comment DO NOT TOUCH code
-
+if method semanthics is not clear, it's better to refactor to split mixed behaviors
 
