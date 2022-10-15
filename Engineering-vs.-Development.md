@@ -124,3 +124,6 @@ component criticality
 building vs. creating for non core tools and systems
 over designing architecture when prototyping, vs. short sight designing when developing product
 handling failures: tracking, informing to whom, and what: system admins, devs, users, infra admins
+fail tolerance testing, random monkey at netflix
+proper protocol to handle errors: avoiding chenobyl fails
+lessons from other engineering domains
