@@ -76,3 +76,4 @@ if no one depends on it, is just a prototype
 if no one gets pissed of when it hard fals, it is just a prototype
 if it goes off line for long time when it hard fails, it is just a prototype
 if no one outside the team is using it, is just a prototype
+Working on Protypes are fun, production software is boring
