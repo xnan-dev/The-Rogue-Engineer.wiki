@@ -56,5 +56,7 @@ CONSULTAR AMIGOS / COLEGAS
 Problemas de Ingenieria
 Testing goes deeper
 branching gets deeper
+non functional requirements goes deeper
+
 
 
