@@ -110,6 +110,7 @@ prepare for the worst, be defensive on core functionality and MVP dependencies.
 automate MVP testing
 prepare for rollbacking
 storage in protopyping vs. production
+cover simil Compiler Design book (el del dragón)
 
 
 
