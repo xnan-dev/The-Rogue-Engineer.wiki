@@ -54,4 +54,7 @@ Event Tracking and Tracing
 Architecture Types on Prototype vs. Production    
 CONSULTAR AMIGOS / COLEGAS
 Problemas de Ingenieria
+Testing goes deeper
+branching gets deeper
+
 
