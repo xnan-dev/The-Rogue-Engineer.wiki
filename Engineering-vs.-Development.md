@@ -132,3 +132,4 @@ keeping users work when failing (the boats at titanic)
 los pilotos de prueba en la aviacion
 horas de vuelo estables
 building stable systems
+aviacion: rapid testing como hacer un planeadorque despegue pedaleando
