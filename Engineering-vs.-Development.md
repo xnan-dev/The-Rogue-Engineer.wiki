@@ -126,4 +126,6 @@ over designing architecture when prototyping, vs. short sight designing when dev
 handling failures: tracking, informing to whom, and what: system admins, devs, users, infra admins
 fail tolerance testing, random monkey at netflix
 proper protocol to handle errors: avoiding chenobyl fails
-lessons from other engineering domains
+lessons from other engineering domainsç
+respawning services when recoverable and how much
+keeping users work when failing (the boats at titanic)
