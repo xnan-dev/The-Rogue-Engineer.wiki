@@ -108,5 +108,8 @@ modules and components that you need in production but depend on production
 quotes from outside computing (literature, philosophy, etc)
 prepare for the worst, be defensive on core functionality and MVP dependencies.
 automate MVP testing
+prepare for rollbacking
+storage in protopyping vs. production
+
 
 
