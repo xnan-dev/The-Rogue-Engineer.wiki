@@ -77,3 +77,8 @@ if no one gets pissed of when it hard fals, it is just a prototype
 if it goes off line for long time when it hard fails, it is just a prototype
 if no one outside the team is using it, is just a prototype
 Working on Protypes are fun, production software is boring
+If the software includes sketchy or half baked functionality, it should
+be marked as experimental, should not go to production
+do not send to production branch anything sketchy
+batch changes to production to allow manual, thorough testing
+
