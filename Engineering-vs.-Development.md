@@ -111,6 +111,7 @@ automate MVP testing
 prepare for rollbacking
 storage in protopyping vs. production
 cover simil Compiler Design book (el del dragón)
+Treat like a frog your prototype and like a prince your productive system
 
 
 
