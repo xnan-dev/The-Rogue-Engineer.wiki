@@ -136,3 +136,4 @@ aviacion: rapid testing como hacer un planeadorque despegue pedaleando
 how is right ? developer or engineer: depends, also, need of communication, allow expert developers to explore alternative prototypes and express
 avoiding failures for lack of resources (engineers x-times resistant on risky pieces, the gas tank pressure resistance)
 blackboxing: classes and functions, vs. mathematicians/phisics style
+build for fail vs. build prototype, el mono loco. 
