@@ -137,3 +137,7 @@ how is right ? developer or engineer: depends, also, need of communication, allo
 avoiding failures for lack of resources (engineers x-times resistant on risky pieces, the gas tank pressure resistance)
 blackboxing: classes and functions, vs. mathematicians/phisics style
 build for fail vs. build prototype, el mono loco. 
+titanic y compartimientos estancos - cuantos componentes pueden fallar hasta fallo sistemico
+simulacion de fallas y las plantas atomicas
+error humano y disponibilidad de servicios: qué pasa cuando un operador se equivoca ?
+qué pasa cuando se dispara la orden incorrecta ? es aceptable un timer antes de hacer la operacion real (ej. gmail con plugin que retrasa el envio de correos).
