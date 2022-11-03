@@ -170,3 +170,5 @@ the barn and the cake: getting depleted and disenchanted from your turned too bi
 picking small enough projects
 preguntas honestas: are you willing to get all the ecosystem and production support needed after prototyping ?
 do not half ass refactor mixed with feature dev
+
+the crystal castle: perfect prototypes vs. fault tolerant software
