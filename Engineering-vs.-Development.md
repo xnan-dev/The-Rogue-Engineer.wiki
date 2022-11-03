@@ -163,3 +163,6 @@ todo programador creativo tiene una placard lleno de prototype corpses.
 agregar HUMOR, acá y allá.
 
 dedicar capitulos a distintas personas
+
+code quality, la petit engineering vs. la big one,
+big engineers are blind to crappy software as long as it merrily works.
