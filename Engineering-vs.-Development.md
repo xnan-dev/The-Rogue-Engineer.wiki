@@ -175,3 +175,7 @@ the crystal castle: perfect prototypes vs. fault tolerant software
 every programmer wants to engineer and build from scratch its rolls royce engine.
 keep a cuaderno tracking the work you are doing, what is critical, pending or failing, and doodle designs, future improvements
 you are unwisely have kraft lust to do.
+
+do not get too much in love with design patterns and big engieering approaches (gazillon interfaces, empty long service calls that do just nothing,
+intermediate adapters everywhere just in case you want to change from one tech to another (typical persistence, etc.). Ejemplo
+de java sus niveles de abstraccion para persistencia (charla con adrian)
