@@ -172,3 +172,4 @@ preguntas honestas: are you willing to get all the ecosystem and production supp
 do not half ass refactor mixed with feature dev
 
 the crystal castle: perfect prototypes vs. fault tolerant software
+every programmer wants to engineer and build from scratch its rolls royce engine.
