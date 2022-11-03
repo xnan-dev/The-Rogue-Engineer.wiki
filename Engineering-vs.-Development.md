@@ -141,3 +141,9 @@ titanic y compartimientos estancos - cuantos componentes pueden fallar hasta fal
 simulacion de fallas y las plantas atomicas
 error humano y disponibilidad de servicios: qué pasa cuando un operador se equivoca ?
 qué pasa cuando se dispara la orden incorrecta ? es aceptable un timer antes de hacer la operacion real (ej. gmail con plugin que retrasa el envio de correos).
+
+orden de resolucion de problemas:
+ingenieria,arquitectura,hardware,soluciones standard,programacion,hacking.
+
+publico objetivo: petit engineers, hobistas, rogue programmers, small auto governed teams, lustkraft guys.
+no crap redaccion, nada de buzzwords
