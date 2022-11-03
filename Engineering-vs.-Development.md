@@ -169,3 +169,4 @@ big engineers are blind to crappy software as long as it merrily works.
 the barn and the cake: getting depleted and disenchanted from your turned too big to tame project
 picking small enough projects
 preguntas honestas: are you willing to get all the ecosystem and production support needed after prototyping ?
+do not half ass refactor mixed with feature dev
