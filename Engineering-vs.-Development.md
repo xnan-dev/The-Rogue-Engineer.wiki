@@ -179,3 +179,5 @@ you are unwisely have kraft lust to do.
 do not get too much in love with design patterns and big engieering approaches (gazillon interfaces, empty long service calls that do just nothing,
 intermediate adapters everywhere just in case you want to change from one tech to another (typical persistence, etc.). Ejemplo
 de java sus niveles de abstraccion para persistencia (charla con adrian)
+
+Memes: Mitos (ej. Not bug, it's a feature)
