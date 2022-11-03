@@ -173,3 +173,5 @@ do not half ass refactor mixed with feature dev
 
 the crystal castle: perfect prototypes vs. fault tolerant software
 every programmer wants to engineer and build from scratch its rolls royce engine.
+keep a cuaderno tracking the work you are doing, what is critical, pending or failing, and doodle designs, future improvements
+you are unwisely have kraft lust to do.
