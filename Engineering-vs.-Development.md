@@ -150,3 +150,8 @@ no crap redaccion, nada de buzzwords
 
 testing, cuando es demasiado, preferencia por el testing grueso, retrasarlo tanto como sea posible, hasta fijar arquitectura, funcionalidad, requesitos adhoc que aparezcan.
 
+diccionario no crap de ingenieria
+app ecosystem: additional software needed to make the thing useful.
+
+
+
