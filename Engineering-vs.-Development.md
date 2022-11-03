@@ -147,3 +147,6 @@ ingenieria,arquitectura,hardware,soluciones standard,programacion,hacking.
 
 publico objetivo: petit engineers, hobistas, rogue programmers, small auto governed teams, lustkraft guys.
 no crap redaccion, nada de buzzwords
+
+testing, cuando es demasiado, preferencia por el testing grueso, retrasarlo tanto como sea posible, hasta fijar arquitectura, funcionalidad, requesitos adhoc que aparezcan.
+
