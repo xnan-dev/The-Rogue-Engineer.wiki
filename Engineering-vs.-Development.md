@@ -153,5 +153,9 @@ testing, cuando es demasiado, preferencia por el testing grueso, retrasarlo tant
 diccionario no crap de ingenieria
 app ecosystem: additional software needed to make the thing useful.
 
+if you knocked the wrong door: you want to learn big engineering, not la petit one: 
+ideas de como aprender (basicamente entrar a la industria , prestar atencion, hablar con
+gente que trabaje en esos roles o hacer carrera como ingeniero desde un rol raso), y despacharlo
+gentilmente hacia otras secciones de amazon.
 
 
