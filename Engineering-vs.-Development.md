@@ -158,4 +158,8 @@ ideas de como aprender (basicamente entrar a la industria , prestar atencion, ha
 gente que trabaje en esos roles o hacer carrera como ingeniero desde un rol raso), y despacharlo
 gentilmente hacia otras secciones de amazon.
 
+todo programador creativo tiene una placard lleno de prototype corpses.
 
+agregar HUMOR, acá y allá.
+
+dedicar capitulos a distintas personas
