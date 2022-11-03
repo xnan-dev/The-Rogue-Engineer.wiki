@@ -166,3 +166,4 @@ dedicar capitulos a distintas personas
 
 code quality, la petit engineering vs. la big one,
 big engineers are blind to crappy software as long as it merrily works.
+the barn and the cake: getting depleted and disenchanted from your turned too big to tame project
