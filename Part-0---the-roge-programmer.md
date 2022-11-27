@@ -1,6 +1,9 @@
 ```php
 
+
+
                         0.   A spark
+
 
 As closer we are to the a concept model and to the prototype, 
 we flight bare bones, fast to code and explore alternatives, 
@@ -40,8 +43,10 @@ and a cathedral dominates the village.
 
 Our beloved prototype must suffer a brutal dissection. 
 
+
                
-                      0. Masonry
+                     1.   Masonry
+
 
 Role play starts. The artisan, rogue programmer encounters 
 the mason architect. We are brought in the dawn of architecture.  
