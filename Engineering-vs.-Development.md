@@ -1,3 +1,8 @@
+BRAINSTORMING - DO NOT READ - 
+
+
+
+
 Taming Software Engineering for Developers
 From prototypes to Production
 
